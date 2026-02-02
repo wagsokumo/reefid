@@ -1,0 +1,7 @@
+{
+  "name": "ReefID - Tropical Fish Identifier",
+  "description": "An AI-powered mobile web application designed to identify tropical saltwater fish species using Gemini-3-flash-preview. Features include real-time image recognition, species facts, and Google Search grounding.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
